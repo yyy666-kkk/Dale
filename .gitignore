@@ -1,0 +1,34 @@
+# Local signing and configuration
+.private/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+local.properties
+signing.txt
+# Build outputs, test captures and local dependencies
+/build/
+/dist/
+*.apk
+*.aab
+*.idsig
+node_modules/
+.gradle/
+.idea/
+.vscode/
+# Personal exports, design references and phone recordings
+/Dale-*.json
+/APP参考示例图*/
+/APP图标/
+/V*更新/
+*.mp4
+*.mov
+*.webm
+# Third-party notice is distributed in docs/third-party/
+/LICENSE-AppleDesign.txt
+Thumbs.db
+.DS_Store
